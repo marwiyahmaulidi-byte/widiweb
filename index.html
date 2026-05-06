@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff0f5;
+      color: #333;
+    }
+
+    header {
+      background: #ff69b4;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border: 3px solid white;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #ff85c1;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffe4ec;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(255,105,180,0.2);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .skill {
+      margin: 10px 0;
+    }
+
+    .bar {
+      height: 10px;
+      background: #ffd1e6;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 10px;
+      background: #ff69b4;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ff69b4;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://i.ibb.co.com/JRkg6W3c/IMG-20260502-WA0029.jpg" alt="IMG-20260502-WA0029" border="0"></a>
+  <h1>Widi</h1>
+  <p>Creative Designer | Content Creator</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#works">Works</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <div class="card">
+    <h2>About Me</h2>
+    <p> Haii! 💕 Aku adalah siswa DKV yang suka banget dunia desain dan hal-hal kreatif. Aku senang bikin karya seperti desain grafis, ilustrasi, dan editing foto yang lucu, menarik, dan penuh warna ✨🎨
+
+Buat aku, desain itu kayak cara bercerita tanpa kata—bisa nyampein pesan dengan cara yang seru dan eye-catching. Aku juga suka eksplor ide-ide baru dan terus belajar biar skill aku makin berkembang 🌷💫
+
+Aku berharap bisa jadi desainer yang kreatif, unik, dan bisa bikin karya yang bikin orang bilang, “ih lucu banget!” 🥺💖</p>
+  </div>
+</section>
+
+<section id="works">
+  <div class="card">
+    <h2>My Project</h2>
+    <div class="gallery">
+      <img src="pic1.html" alt="Work 1">
+      <img src="pic2.html" alt="Work 2">
+      <img src="pic3.html" alt="Work 3">
+      <img src="pic4.html" alt="Work 4">
+      <img src="pic5.html" alt="Work 5">
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="card">
+    <h2>My Skills</h2>
+
+    <div class="skill">
+      <p>FOTOGRAFY</p>
+      <div class="bar"><div class="bar-fill" style="width: 85%"></div></div>
+    </div>
+
+    <div class="skill">
+      <p>COREL DRAW</p>
+      <div class="bar"><div class="bar-fill" style="width: 70%"></div></div>
+    </div>
+
+    <div class="skill">
+      <p>CANVA</p>
+      <div class="bar"><div class="bar-fill" style="width: 80%"></div></div>
+    </div>
+
+    <div class="skill">
+      <p>VIDEOGRAFY</p>
+      <div class="bar"><div class="bar-fill" style="width: 70%"></div></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card">
+    <h2>Contact Me</h2>
+    <p>Email: marwiyahmaulidi@gmail.com</p>
+    <p>Instagram: @hllowidii_</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Your Name. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
